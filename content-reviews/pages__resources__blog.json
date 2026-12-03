@@ -1,15 +1,21 @@
 {
   "file": "pages/resources/blog.html",
-  "sha256": "47b146b4405260aefb73ed7ccb3a718f45f83e640e92213875dd8d685b006bc9",
+  "sha256": "78b0eb2bf2f2cabe075ef14a0ecaac55f5f7913e026f11f2e1fbbe25dcc0f1ce",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-11-13T07:05:02.000Z",
+  "at": "2026-12-03T07:06:13Z",
   "findings": [
     {
-      "line": 632,
+      "line": 638,
       "rule": "ATA membership (open question, flagged not failed)",
       "quote": "ATA Member",
-      "why": "Company-level ATA corporate membership is unresolved as of 2026-11-11 (CLAUDE.md B2 forbids it; nobody has confirmed whether Taika holds corporate membership). Per the reviewer spec it stays on existing pages and is not deleted until Jason answers; do not copy it onto new pages. Pre-existing footer text, not part of today's change. Advisory only; it does not block this page."
+      "why": "Company-level ATA corporate membership is still unresolved (open since 2026-11-11). The reviewer spec cites CLAUDE.md B2 as forbidding it, and nobody has confirmed whether Taika holds corporate membership. The spec says it stays on existing pages and is not deleted until Jason answers, and it must not be copied onto new pages. This is pre-existing footer text, not part of today's change. Advisory only; it does not block this page."
+    },
+    {
+      "line": 577,
+      "rule": "Unverified facts / claim register missing (advisory, non-blocking)",
+      "quote": "all 50 states, 300+ languages",
+      "why": "The reviewer spec checks marks and counts against 'CLAUDE.md B2', but this repo's CLAUDE.md has no B2 section and no claim register. That leaves nothing in-repo to check the site-wide marks against: GSA Schedule/Contract Holder, NASPO ValuePoint, Veteran-Owned, SAM Registered (lines 172-176, 638) and this count. This is pre-existing site-wide chrome that earlier reviews have passed, and it is not part of today's change, so it does not block this page. Jason should restore the claim register (B2) to CLAUDE.md so these claims can be checked against a written source."
     }
   ]
 }

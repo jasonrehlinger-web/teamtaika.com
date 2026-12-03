@@ -156,6 +156,10 @@
   from = "/blog/bengali-translation-services-new-york"
   to = "/pages/resources/blog/bengali-translation-services-new-york.html"
   status = 200
+[[redirects]]
+  from = "/blog/polish-document-translation"
+  to = "/pages/resources/blog/polish-document-translation.html"
+  status = 200
 
 [[redirects]]
   from = "/blog/school-district-language-access-plan"
@@ -1896,6 +1900,11 @@
 [[redirects]]
   from = "/pages/resources/blog/bengali-translation-services-new-york.html"
   to = "/blog/bengali-translation-services-new-york"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pages/resources/blog/polish-document-translation.html"
+  to = "/blog/polish-document-translation"
   status = 301
   force = true
 [[redirects]]

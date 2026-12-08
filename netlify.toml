@@ -160,6 +160,10 @@
   from = "/blog/polish-document-translation"
   to = "/pages/resources/blog/polish-document-translation.html"
   status = 200
+[[redirects]]
+  from = "/blog/certified-chinese-translator"
+  to = "/pages/resources/blog/certified-chinese-translator.html"
+  status = 200
 
 [[redirects]]
   from = "/blog/school-district-language-access-plan"
@@ -1905,6 +1909,11 @@
 [[redirects]]
   from = "/pages/resources/blog/polish-document-translation.html"
   to = "/blog/polish-document-translation"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pages/resources/blog/certified-chinese-translator.html"
+  to = "/blog/certified-chinese-translator"
   status = 301
   force = true
 [[redirects]]

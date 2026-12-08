@@ -1,0 +1,21 @@
+{
+  "file": "pages/resources/blog/certified-chinese-translator.html",
+  "sha256": "bb9defe2b729a62d54909acc0f4ffc0abef77653605687031ca4fa0cddf03d59",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-08T07:06:36Z",
+  "findings": [
+    {
+      "line": 295,
+      "rule": "Compliance deadlines (scan question, ruled not a deadline)",
+      "quote": "Jason R. Ehlinger · June 17, 2026",
+      "why": "The scan flagged 'June 17, 2026'. It is the publication date on a related-post card, not a compliance deadline. The urgency banner (line 80) correctly uses {{ADA_DEADLINE_LARGE}}, {{ADA_DEADLINE_SMALL}} and {{SEC504_DEADLINE}} tokens. No finding."
+    },
+    {
+      "line": 279,
+      "rule": "Unverified facts / claim register missing (advisory, non-blocking)",
+      "quote": "veteran-owned language services company, SAM registered and holding GSA Schedule and NASPO ValuePoint contracts",
+      "why": "The text matches the 'Why Taika' paragraph passed on 2026-12-03 for polish-document-translation.html. It has an in-repo trail: CLAUDE.md line 11 (veteran-owned), CLAUDE.md line 173 (GSA SIN 541930) and the pages/government/naspo-valuepoint-master-agreement.html contract page. But the brief's register, CLAUDE.md B2, does not exist in this repo's CLAUDE.md, so these marks cannot be checked against a written list. Jason should restore B2. This is not blocking."
+    }
+  ]
+}

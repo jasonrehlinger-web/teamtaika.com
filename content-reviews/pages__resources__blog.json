@@ -1,21 +1,21 @@
 {
   "file": "pages/resources/blog.html",
-  "sha256": "78b0eb2bf2f2cabe075ef14a0ecaac55f5f7913e026f11f2e1fbbe25dcc0f1ce",
+  "sha256": "acc0e99d6f47bc9c1b8bf18350f98a638f65d48a210d1af558796f218cf55ba9",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-03T07:06:13Z",
+  "at": "2026-12-08T07:06:36Z",
   "findings": [
     {
-      "line": 638,
-      "rule": "ATA membership (open question, flagged not failed)",
-      "quote": "ATA Member",
-      "why": "Company-level ATA corporate membership is still unresolved (open since 2026-11-11). The reviewer spec cites CLAUDE.md B2 as forbidding it, and nobody has confirmed whether Taika holds corporate membership. The spec says it stays on existing pages and is not deleted until Jason answers, and it must not be copied onto new pages. This is pre-existing footer text, not part of today's change. Advisory only; it does not block this page."
+      "line": 212,
+      "rule": "Scope of review",
+      "quote": "Certified Chinese Translator: What “Certified” Actually Means, and What to Ask For",
+      "why": "Ruled on the diff against HEAD: one new card plus post counts changed 58→59 and Certified Translation 13→14. HEAD's normalised hash (78b0eb2b…) equals the previous passing review of 2026-12-03, so the rest of the file is already attested. The card's excerpt matches the reviewed post. Counts verified: 59 cards in total, 14 with data-category=\"translation\". The dates the scan flagged are post publication dates on cards, not compliance deadlines."
     },
     {
-      "line": 577,
-      "rule": "Unverified facts / claim register missing (advisory, non-blocking)",
-      "quote": "all 50 states, 300+ languages",
-      "why": "The reviewer spec checks marks and counts against 'CLAUDE.md B2', but this repo's CLAUDE.md has no B2 section and no claim register. That leaves nothing in-repo to check the site-wide marks against: GSA Schedule/Contract Holder, NASPO ValuePoint, Veteran-Owned, SAM Registered (lines 172-176, 638) and this count. This is pre-existing site-wide chrome that earlier reviews have passed, and it is not part of today's change, so it does not block this page. Jason should restore the claim register (B2) to CLAUDE.md so these claims can be checked against a written source."
+      "line": 644,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text, not part of this change. Company-level ATA corporate membership has been unresolved since 2026-11-11, so per the brief it is neither deleted nor copied onto new pages until Jason answers. This is advisory and does not block."
     }
   ]
 }

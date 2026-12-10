@@ -1,0 +1,27 @@
+{
+  "file": "pages/resources/blog/on-site-vs-remote-interpretation.html",
+  "sha256": "31e9cdb9e844be979d145c57944ff95950d4c64f82e98a23df40ef1576a38e73",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-10T07:03:31Z",
+  "findings": [
+    {
+      "line": 378,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text. Nobody has confirmed whether Taika holds ATA corporate membership (open since 2026-11-11). Per the reviewer spec it is not deleted from existing pages until Jason answers, and it must not be copied onto new pages. Advisory only: it does not block this page."
+    },
+    {
+      "line": 178,
+      "rule": "ATA company-level claim (advisory, non-blocking)",
+      "quote": "ATA Certified Vendors",
+      "why": "Pre-existing trust-wall label. Commit 78cf6e2 deliberately renamed 'ATA Member' to this, meaning the linguists Taika engages, which is the approved 'ATA Certified translators' claim. But it sits in a row of company credentials (GSA, NASPO, VOSB, SAM), so a buyer could read it as 'Taika is an ATA-certified vendor', and ATA does not certify companies. Not failed, because it predates this edit and was a deliberate wording choice. Jason should consider 'ATA Certified Translators' on all ~30 blog pages that use it."
+    },
+    {
+      "line": 378,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "BBB Accredited A+",
+      "why": "Pre-existing footer text. It was removed from the trust strip in commit 78cf6e2 but is still in the footer, and the repo has no record verifying it. The same footer passed review on opi-vri-guide. Jason should confirm the accreditation is current."
+    }
+  ]
+}

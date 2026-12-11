@@ -1,0 +1,39 @@
+{
+  "file": "pages/resources/blog/enterprise-localization-program.html",
+  "sha256": "aeb8985b4db10a6b014299304eac55457bbd736bede9468fbfbd4a0c4dd6dd5b",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-11T20:28:49Z",
+  "findings": [
+    {
+      "line": 178,
+      "rule": "ATA certification (resolved)",
+      "quote": "ATA Certified Translators",
+      "why": "The earlier blocking label 'ATA Certified Vendors' now reads 'ATA Certified Translators', which is the approved wording. A word-level diff against the committed page shows only this change and the new sentence at line 198."
+    },
+    {
+      "line": 366,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Company-level ATA corporate membership is unresolved as of 2026-11-11; the reviewer spec says CLAUDE.md B2 forbids it and nobody has confirmed whether Taika holds corporate membership. Pre-existing footer text. Per the spec it stays on existing pages and is not deleted until Jason answers; do not copy it onto new pages. Advisory only: it does not block this page."
+    },
+    {
+      "line": 261,
+      "rule": "ISO wording (advisory)",
+      "quote": "ISO 17100-conformant translation ... ISO 17100-conformant delivery (also line 281)",
+      "why": "Not a certification, accreditation or membership claim, so it does not fail. It is a paraphrase of the only approved sentence ('meets and exceeds ISO 17100, 9001, 27001 and 18587 standards'). The answer-box use at line 201 is advice to the buyer and is fine. ISO 18587 appears only in the machine-translation section, where MT is genuinely in play."
+    },
+    {
+      "line": 162,
+      "rule": "Unverified marks (advisory)",
+      "quote": "5.0 Google Rating; SBA VOSB; GSA Schedule; NASPO ValuePoint; SAM Registered; BBB Accredited A+",
+      "why": "Pre-existing nav, trust-wall and footer marks, and the body's 'veteran-owned (VOSB), SAM-registered provider on GSA Schedule and NASPO ValuePoint contracts'. The brief says verified marks are listed in CLAUDE.md B2, but this repo's CLAUDE.md has no B2 section. These marks are asserted on pages/credentials.html (baselined) and were passed in earlier reviews, so they are not failed here. Jason should restore the claim register to this repo's CLAUDE.md so reviewers can check against it."
+    },
+    {
+      "line": 198,
+      "rule": "This run's edit (no finding)",
+      "quote": "If you are buying enterprise translation and localization services, make asset ownership the first clause you negotiate, not the last.",
+      "why": "Advice to the buyer. It makes no credential, outcome, statistic or capability claim. The link https://www.taikatranslations.com/enterprise-localization-services returned HTTP 200 on 2026-12-11. Clean."
+    }
+  ]
+}

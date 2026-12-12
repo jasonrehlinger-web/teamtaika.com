@@ -1,0 +1,45 @@
+{
+  "file": "pages/resources/blog/hipaa-translation-vendor-baa-requirements.html",
+  "sha256": "47fe66c94460ab94fab6e295f458fe9c7bb27a08163a4420c91916517ad7cf8f",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-12T07:02:52Z",
+  "findings": [
+    {
+      "line": 178,
+      "rule": "ATA certification (resolved)",
+      "quote": "ATA Certified Translators",
+      "why": "The trust-wall label previously read 'ATA Certified Vendors', which attached ATA certification to companies. It now reads 'ATA Certified Translators', the approved wording. A word-level diff against HEAD shows only this change and the sentence appended at line 198. Body line 306 ('ATA-certified linguists') is also individual-level and approved."
+    },
+    {
+      "line": 198,
+      "rule": "This run's edit: capability claim (no finding)",
+      "quote": "If you are ready to engage a provider that signs a BAA before any PHI moves, see our HIPAA-compliant translation services.",
+      "why": "The claim that Taika signs a BAA before PHI moves has a trail in this repo: pages/services/hipaa-compliant-translation.html (baselined) says it in its meta description, OG description and FAQ schema, and this page already said it at lines 278, 306 and 314. It makes no outcome, certification or statistic claim. The link https://www.taikatranslations.com/hipaa-compliant-translation returned HTTP 200 on 2026-12-12."
+    },
+    {
+      "line": 399,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Company-level ATA corporate membership has been unresolved since 2026-11-11; the reviewer spec says CLAUDE.md B2 forbids it, and nobody has confirmed whether Taika holds corporate membership. This is pre-existing footer text. Per the spec it stays on existing pages and is not deleted until Jason answers. Do not copy it onto new pages. Advisory only: it does not block this page."
+    },
+    {
+      "line": 329,
+      "rule": "Deadline scan hit (not a deadline)",
+      "quote": "Jason R. Ehlinger · August 11, 2026",
+      "why": "The scan flagged 'August 11, 2026'. It is the publication date on a related-post card, not a compliance deadline. The only deadlines on the page are in the urgency bar (line 80), and they use {{ADA_DEADLINE_LARGE}}, {{ADA_DEADLINE_SMALL}} and {{SEC504_DEADLINE}} tokens."
+    },
+    {
+      "line": 162,
+      "rule": "Unverified marks (advisory)",
+      "quote": "5.0 Google Rating; GSA Schedule; NASPO ValuePoint; SBA VOSB; SAM Registered; BBB Accredited A+; veteran-owned, GSA- and NASPO-contracted",
+      "why": "These are pre-existing nav, trust-wall, footer and body marks (lines 162, 175-179, 306, 399). The brief says verified marks are listed in CLAUDE.md B2, but this repo's CLAUDE.md has no B2 section. pages/credentials.html (baselined) asserts the same marks, and earlier reviews passed them, so they are not failed here. Jason should restore the claim register to this repo's CLAUDE.md so reviewers can check against it."
+    },
+    {
+      "line": 201,
+      "rule": "Regulatory accuracy (no finding)",
+      "quote": "45 CFR §160.103 ... §164.502(e) and §164.504(e) ... §164.410 ... 60 calendar days ... §164.502(e)(1)(ii) and §164.504(e)(5) ... §164.502(b)",
+      "why": "Checked each citation against the HIPAA rules: the business associate definition, the BAA requirement, the required BAA contents, the 60-day outer limit for a business associate's breach notice, subcontractor flow-down, minimum necessary and the conduit exception are all stated correctly. 'HHS does not certify vendors' is correct. The page denies that 'HIPAA certified' exists rather than claiming it, and it carries a not-legal-advice disclaimer (line 308). No outcome promises, no ISO claims, no EO 13166, no named clients or individuals."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "pages/resources/blog/nonprofit-language-access-federal-funding.html",
+  "sha256": "4083eac79deb9244a2ad08a5504db76093130230b8f550fc4e84b876e638fe70",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-13T07:03:39Z",
+  "findings": [
+    {
+      "line": 368,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text. Whether Taika holds ATA corporate membership has been unresolved since 2026-11-11. Per the reviewer spec it stays on existing pages until Jason answers and must not be copied onto new pages. Advisory only."
+    },
+    {
+      "line": 368,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "BBB Accredited A+",
+      "why": "Pre-existing footer text with no verification record in this repo; the same footer passed review on other blog pages. Jason should confirm the accreditation is current."
+    }
+  ]
+}

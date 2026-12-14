@@ -164,6 +164,10 @@
   from = "/blog/certified-chinese-translator"
   to = "/pages/resources/blog/certified-chinese-translator.html"
   status = 200
+[[redirects]]
+  from = "/blog/hindi-translators"
+  to = "/pages/resources/blog/hindi-translators.html"
+  status = 200
 
 [[redirects]]
   from = "/blog/school-district-language-access-plan"
@@ -1914,6 +1918,11 @@
 [[redirects]]
   from = "/pages/resources/blog/certified-chinese-translator.html"
   to = "/blog/certified-chinese-translator"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pages/resources/blog/hindi-translators.html"
+  to = "/blog/hindi-translators"
   status = 301
   force = true
 [[redirects]]

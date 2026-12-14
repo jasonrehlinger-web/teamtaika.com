@@ -1,0 +1,27 @@
+{
+  "file": "pages/resources/blog/hindi-translators.html",
+  "sha256": "5269c45b40bed582a1670b900a258f0d4725d3a553ea29ecbf8ffd6efe4763c7",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-14T07:07:03Z",
+  "findings": [
+    {
+      "line": 276,
+      "rule": "Unverified facts / claim register missing (advisory, non-blocking)",
+      "quote": "veteran-owned language services company, SAM registered and holding GSA Schedule and NASPO ValuePoint contracts",
+      "why": "Same 'Why Taika' text and trust-wall marks (lines 174-178) passed on 2026-12-03 and 2026-12-08. In-repo trail: CLAUDE.md line 11 (veteran-owned), line 173 (GSA SIN 541930), and the NASPO ValuePoint contract page under pages/government/. But CLAUDE.md B2, the register the brief names, does not exist in this repo's CLAUDE.md, so these marks cannot be checked against a written list. Jason should restore B2. Not blocking."
+    },
+    {
+      "line": 177,
+      "rule": "ATA (advisory, non-blocking)",
+      "quote": "ATA Certified Translators",
+      "why": "This is the approved individual-translator wording and stays. The body (line 262) correctly says ATA certifies individuals only in the pairs it tests and tells readers to check the pair. As far as I know, ATA offers no Hindi certification pair. If so, no translator holds an ATA credential for Hindi, and a future edit must not add 'ATA-certified Hindi translator' wording. Confirm on atanet.org before making any Hindi-specific ATA claim. The page makes none now. No company-level ATA claim, no 'ATA member' and no emblem appear."
+    },
+    {
+      "line": 195,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "A large share of the “Hindi” documents that reach U.S. agencies are partly in English, or are written in Marathi, Gujarati, Punjabi, Bengali, Tamil or Urdu.",
+      "why": "This is a qualitative, unquantified statement of trade experience, not a statistic. It is consistent with verifiable facts the page cites: bilingual Indian certificates, Article 343 and the Eighth Schedule, states keeping records in their own official languages, and Marathi using Devanagari. Ruled acceptable. If it is ever turned into a number or a percentage, it needs a source."
+    }
+  ]
+}

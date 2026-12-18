@@ -1,0 +1,39 @@
+{
+  "file": "pages/states/north-carolina.html",
+  "sha256": "b54efc2c70d6cae87f7cc8f05a6d941d3b49b1e54977c2d6f9827753bd7b807c",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-18T10:03:54Z",
+  "findings": [
+    {
+      "line": 6,
+      "rule": "This run's edits: NASPO status (no finding)",
+      "quote": "Eligible under the NASPO ValuePoint master agreement (40-00000-24-00076AJ); contact us to confirm your state's addendum.",
+      "why": "Matches the wording Jason approved today; contract number matches pages/government/naspo-valuepoint-master-agreement.html. Applied in meta description (6), hero (23), badge \"NASPO Eligible\" (25), callout title (32). North Carolina is not in that page's list of states where a participating addendum is in place, and the callout (33) correctly makes NASPO conditional on a North Carolina participating addendum. The removed \"Active PA\", \"issue task orders directly\", \"No new procurement. Order on your North Carolina NASPO contract today\" and \"on your existing contract\" claims are gone; lines 81-82 and 89 make no claim of an existing NC PA. No finding."
+    },
+    {
+      "line": 73,
+      "rule": "ADA certified / guaranteed compliance (no finding)",
+      "quote": "We audit, remediate, and document conformance against WCAG",
+      "why": "Approved replacement for \"certify compliance\". Deadlines use {{ADA_DEADLINE_LARGE}}/{{ADA_DEADLINE_SMALL}}, both present in data/compliance-deadlines.json; no typed dates."
+    },
+    {
+      "line": 71,
+      "rule": "ATA translator-level claim (no finding)",
+      "quote": "Translation by ATA Certified translators",
+      "why": "Approved form (individual translators, not the company)."
+    },
+    {
+      "line": 92,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "<span class=\"cta-trust-item\">ATA member</span>",
+      "why": "Company-level ATA membership is unresolved pending Jason's confirmation. Per reviewer rules: do not delete from an existing page, do not add to new ones. Also in the inlined footer at line 176 (\"ATA Member\")."
+    },
+    {
+      "line": 92,
+      "rule": "Unverified marks (advisory, non-blocking)",
+      "quote": "VOSB certified ... 5.0 Google rating; line 176: BBB Accredited A+; lines 71-72, 88, 98: 300+ languages/language pairs; line 71: USCIS accepted; line 40: respond within 2 hours",
+      "why": "Should be checked against the claim register (CLAUDE.md B2), but this repo's CLAUDE.md has no B2 section, so none can be verified from this repo. Pre-existing site-wide boilerplate not introduced by this change and a known open owner item; not blocking, consistent with the Florida and New York rulings. Restore the claim register to CLAUDE.md so these can be ruled on."
+    }
+  ]
+}

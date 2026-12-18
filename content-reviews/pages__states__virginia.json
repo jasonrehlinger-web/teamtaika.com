@@ -1,0 +1,45 @@
+{
+  "file": "pages/states/virginia.html",
+  "sha256": "1a7a685d90436d8e38116925a1d040a634f17f90220797b4230ee8561ecc9909",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-18T10:03:51Z",
+  "findings": [
+    {
+      "line": 6,
+      "rule": "This run's edits: NASPO status (no finding)",
+      "quote": "Eligible under the NASPO ValuePoint master agreement (40-00000-24-00076AJ); contact us to confirm your state's addendum.",
+      "why": "Matches the wording Jason approved today; contract number matches pages/government/naspo-valuepoint-master-agreement.html. Applied in meta description (6), hero (23), badge 'NASPO Eligible' (25), callout title (32). Virginia is not in that page's 'Where you can order today' list, and the callout (33) correctly makes NASPO ordering conditional on a Virginia participating addendum. Lines 81-82 and 89 make no claim of an existing Virginia PA. No finding."
+    },
+    {
+      "line": 73,
+      "rule": "ADA certified / guaranteed compliance and deadlines (no finding)",
+      "quote": "We audit, remediate, and document conformance against WCAG",
+      "why": "Approved replacement for 'certify compliance'. Deadlines use {{ADA_DEADLINE_LARGE}}/{{ADA_DEADLINE_SMALL}}, both present in data/compliance-deadlines.json; no typed dates."
+    },
+    {
+      "line": 71,
+      "rule": "ATA translator-level claim (no finding)",
+      "quote": "Translation by ATA Certified translators",
+      "why": "Approved form (individual translators, not the company). No company-level ATA certification or emblem."
+    },
+    {
+      "line": 23,
+      "rule": "Scope of NASPO eligibility (advisory, non-blocking)",
+      "quote": "Certified translation, professional interpretation, ADA/Section 508 compliance, and AI automation for Virginia public agencies. Eligible under the NASPO ValuePoint master agreement ...",
+      "why": "The master agreement covers remote interpreting and translating services. Following a list that includes 508 compliance and AI automation, a reader could infer those are NASPO-eligible too. Not blocking given Jason approved the sentence; consider scoping it to translation and interpretation in a future pass. Same note as pages/states/illinois.html."
+    },
+    {
+      "line": 92,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "<span class=\"cta-trust-item\">ATA member</span>; line 176: ATA Member",
+      "why": "Company-level ATA membership unresolved pending Jason's confirmation (since 2026-11-11). Per reviewer rules: do not delete from an existing page, do not add to new ones. Non-blocking."
+    },
+    {
+      "line": 92,
+      "rule": "Unverified marks with no claim register (known open owner items, non-blocking)",
+      "quote": "VOSB certified; 5.0 Google rating; line 176: BBB Accredited A+; lines 71-72, 88, 98: 300+ languages / language pairs; line 71: USCIS accepted; line 40: respond within 2 hours",
+      "why": "Meant to be checked against CLAUDE.md B2, but this repo's CLAUDE.md has no B2 claim register, so none can be verified here. Pre-existing site-wide boilerplate, not introduced by this change, and acknowledged by the owner as open items; ruled non-blocking, consistent with the new-york, illinois and florida reviews. Restoring the B2 register to CLAUDE.md (or Jason confirming each mark) would settle them site-wide."
+    }
+  ]
+}

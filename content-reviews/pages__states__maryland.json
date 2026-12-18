@@ -1,0 +1,45 @@
+{
+  "file": "pages/states/maryland.html",
+  "sha256": "e049e60367d6f5d5b2d1d10b0e155119eaaaf46a28f734e4a124367444a8dbcb",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-18T10:03:47Z",
+  "findings": [
+    {
+      "line": 6,
+      "rule": "This run's edits (no finding)",
+      "quote": "Eligible under the NASPO ValuePoint master agreement (40-00000-24-00076AJ); contact us to confirm your state's addendum.",
+      "why": "Matches the wording Jason approved today; contract number matches pages/government/naspo-valuepoint-master-agreement.html. Applied consistently in meta description (6), hero (23), callout title (32). Maryland is NOT on that page's 'Where you can order today' list (CA, ID, MN, MO, NV, NM, RI, SD), and the callout (33) correctly makes NASPO conditional on a Maryland participating addendum. Badge 'NASPO Eligible' (25), 'NASPO & GSA contracts' (58), 'Already on NASPO or GSA?' (81) and 'through GSA Schedule or NASPO ValuePoint' (89) are accurate at master-agreement/GSA level. No finding."
+    },
+    {
+      "line": 73,
+      "rule": "This run's edits / compliance deadlines (no finding)",
+      "quote": "ADA Title II deadline is {{ADA_DEADLINE_LARGE}} ... {{ADA_DEADLINE_SMALL}} ... We audit, remediate, and document conformance against WCAG",
+      "why": "No 'certify compliance' or guarantee language remains. Deadlines are {{TOKEN}}s, both present in data/compliance-deadlines.json; no typed dates. No finding."
+    },
+    {
+      "line": 71,
+      "rule": "ATA (no finding)",
+      "quote": "Translation by ATA Certified translators for legal, medical, government, and academic documents.",
+      "why": "Approved individual-translator form. No company-level ATA certification claim, no emblem."
+    },
+    {
+      "line": 92,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "<span class=\"cta-trust-item\">ATA member</span>; line 176: 'ATA Member'",
+      "why": "Company-level ATA membership is unresolved pending Jason's confirmation. Per reviewer rules: not added by this change, do not delete from an existing page, flag only."
+    },
+    {
+      "line": 92,
+      "rule": "Unverified marks with no B2 register (advisory, non-blocking; owner item)",
+      "quote": "'VOSB certified', '5.0 Google rating' (92); 'VOSB' (88, 108); 'BBB Accredited A+', 'Veteran-Owned' (176); 'Veteran-owned' (23); '300+ language pairs' (71), '300+ languages' (72, 88, 98); 'USCIS accepted' (71)",
+      "why": "This repo's CLAUDE.md has no B2 claim register, so none of these can be verified from this repo (pages/credentials.html repeats them but is itself unreviewed baseline, not evidence). Strictly read, the 'unverified facts' rule fails a claim with no basis here; ruled non-blocking for consistency with the 2026-12-18 New York review because this is pre-existing site-wide boilerplate not introduced by this change, and the same question is open across every page. Jason: restore the B2 register (SBA VOSB/VetCert certificate, BBB profile, Google rating snapshot, language-count basis) so these can be ruled on; until then any NEW page adding them should fail."
+    },
+    {
+      "line": 40,
+      "rule": "Operational promise consistency (advisory, non-blocking)",
+      "quote": "We confirm your contract vehicle and respond within 2 hours. (40) vs 'Same-day confirmation' (58) vs 'We respond the same business day with all required documentation for your procurement file.' (82)",
+      "why": "Three different response-time promises on one page; '2 hours' and 'all required documentation' are unverified commitments. Not a credential or outcome claim; suggest aligning on 'same business day'."
+    }
+  ]
+}

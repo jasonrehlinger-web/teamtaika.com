@@ -1,10 +1,16 @@
 {
   "file": "pages/resources/blog/on-site-vs-remote-interpretation.html",
-  "sha256": "31e9cdb9e844be979d145c57944ff95950d4c64f82e98a23df40ef1576a38e73",
+  "sha256": "79467541add3e8e1b43f843bffedad43967148e1903bed568f0fafd0fb7f4979",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-10T07:03:31Z",
+  "at": "2026-12-20T07:03:42Z",
   "findings": [
+    {
+      "line": 198,
+      "rule": "Capability claims (checked, no issue)",
+      "quote": "keep phone and <a href=\"https://www.taikatranslations.com/interpretation/video-remote-interpretation\">video remote interpretation</a> for the rest",
+      "why": "Today's only change. Adds a link to the TT VRI service page; it asserts no new service, since the page already states Taika provides on-demand video interpretation (lines 237, 287, 293). Informational only."
+    },
     {
       "line": 378,
       "rule": "ATA membership (open question, flagged not failed)",
@@ -15,13 +21,19 @@
       "line": 178,
       "rule": "ATA company-level claim (advisory, non-blocking)",
       "quote": "ATA Certified Vendors",
-      "why": "Pre-existing trust-wall label. Commit 78cf6e2 deliberately renamed 'ATA Member' to this, meaning the linguists Taika engages, which is the approved 'ATA Certified translators' claim. But it sits in a row of company credentials (GSA, NASPO, VOSB, SAM), so a buyer could read it as 'Taika is an ATA-certified vendor', and ATA does not certify companies. Not failed, because it predates this edit and was a deliberate wording choice. Jason should consider 'ATA Certified Translators' on all ~30 blog pages that use it."
+      "why": "Pre-existing trust-wall label, deliberately renamed from 'ATA Member' in commit 78cf6e2 to mean the linguists Taika engages. It sits in a row of company credentials (GSA, NASPO, VOSB, SAM), so a buyer could read it as 'Taika is an ATA-certified vendor', and ATA does not certify companies. Not failed because it predates this edit. Jason should consider 'ATA Certified Translators' sitewide."
     },
     {
       "line": 378,
       "rule": "Unverified facts (advisory, non-blocking)",
       "quote": "BBB Accredited A+",
-      "why": "Pre-existing footer text. It was removed from the trust strip in commit 78cf6e2 but is still in the footer, and the repo has no record verifying it. The same footer passed review on opi-vri-guide. Jason should confirm the accreditation is current."
+      "why": "Pre-existing footer text with no verification record in this repo. Jason should confirm the accreditation is current."
+    },
+    {
+      "line": 303,
+      "rule": "Compliance deadlines (scan question, cleared)",
+      "quote": "June 10, 2026",
+      "why": "Publication date on the related-post card for the OPI vs. VRI guide, not a compliance deadline. The only deadlines on the page (line 80) are {{TOKEN}}s, as required."
     }
   ]
 }

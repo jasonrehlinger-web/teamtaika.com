@@ -1,8 +1,8 @@
 {
   "file": "pages/site-directory.html",
-  "sha256": "b02380d686a1654291bd3636eda682bb6831452048758f9955a56645e989c929",
+  "sha256": "079784c368e67930ff0b67978da7c912db82d976c8f2222a4ae08df39fa7f7c7",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-14T07:07:03Z",
+  "at": "2026-12-21T08:16:03Z",
   "findings": []
 }

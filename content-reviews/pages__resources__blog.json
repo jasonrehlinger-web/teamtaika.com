@@ -1,21 +1,21 @@
 {
   "file": "pages/resources/blog.html",
-  "sha256": "bcea1ead40fb9b93cb1a6c2a02343f7b03912c3c5d0b885f82e95ac0dc893d8d",
+  "sha256": "c44dbce9ddad26bba8b082f47a851cfed65ac6b028285248fac00bc84186aa64",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-14T07:07:03Z",
+  "at": "2026-12-21T08:16:07Z",
   "findings": [
     {
       "line": 211,
       "rule": "Scope of review",
-      "quote": "Hindi Translators for Legal and Certified Documents: Check the Language First",
-      "why": "Read all 687 lines, including head meta and OG tags (this page has no JSON-LD). Diff against HEAD: one new card plus counters 59→60 and Certified Translation 14→15. HEAD's normalised hash (acc0e99d…) equals the previous passing review of 2026-12-08. The card's title matches the post's H1/title. Every claim in the excerpt is supported in the post body: bilingual and Marathi/Urdu records, the Article 348 High Court language rules, and English-to-Hindi translation for use in India. Counts verified: 60 cards in total, 15 with data-category=\"translation\", and the other category badges (3/7/20/5/7/2/1) match the cards. The dates the scan flagged are post publication dates on cards, not compliance deadlines. The urgency bar and the WCAG card both use {{ADA_DEADLINE_*}} tokens."
+      "quote": "Certified Spanish Translation: What U.S. Offices Accept, and When You Need a Sworn Translator Instead",
+      "why": "Read all 693 lines, including the head meta and OG tags (the page has no JSON-LD). Diffed against HEAD: one new card plus the counters going 60→61 and Certified Translation 15→16. HEAD's normalised hash (bcea1ead…) matches the previous passing review of 2026-12-14, so nothing else changed. The card title matches the post's <title> and H1. The card's byline, date (December 21, 2026, matching datePublished 2026-12-21) and '7 min read' match the post meta. Every excerpt claim is backed by a section of the post: what USCIS and U.S. courts accept ('Which \"Certified\" Do You Need?'), sworn translators for Spain and Latin America (the sworn-translator rows and 'Going the Other Way'), and the surname, marginal-note and date mistakes (the H3s 'Two surnames, one identity', 'Marginal notes and annotations' and 'Dates and numbers'). The excerpt makes no outcome promise; it says these mistakes 'get Spanish translations questioned'. Counts checked: 61 cards in all, 16 with data-category=\"translation\", and the other badges (3/7/20/5/7/2/1) match the cards. The target /blog/certified-spanish-translation exists and is wired in netlify.toml (lines 172 and 1933). The dates on the cards are post publication dates, not compliance deadlines. The urgency bar and the WCAG card still use {{ADA_DEADLINE_*}} tokens."
     },
     {
-      "line": 650,
+      "line": 656,
       "rule": "ATA membership (open question, flagged not failed)",
       "quote": "ATA Member",
-      "why": "Pre-existing footer text, not part of this change. Whether Taika holds ATA corporate membership has been unresolved since 2026-11-11, so per the brief it is neither deleted nor copied onto new pages until Jason answers. Advisory, does not block. (The trust-wall label 'ATA Certified Translators' at line 175 is the approved wording and is not flagged.)"
+      "why": "This footer text already existed and is not part of this change. Whether Taika holds ATA corporate membership has been unresolved since 2026-11-11. Per the brief, it is neither deleted nor copied onto new pages until Jason answers. Advisory only; it does not block. The trust-wall label 'ATA Certified Translators' at line 175 is the approved wording and is not flagged."
     }
   ]
 }

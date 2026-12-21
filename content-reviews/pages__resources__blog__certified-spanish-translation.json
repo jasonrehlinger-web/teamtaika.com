@@ -1,0 +1,51 @@
+{
+  "file": "pages/resources/blog/certified-spanish-translation.html",
+  "sha256": "ad296cf5ba3ab9c3df00f641ddcf850f5f9853cc7f8c850dbddeea9d33794433",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-21T08:18:02Z",
+  "findings": [
+    {
+      "line": 300,
+      "rule": "Unverified facts: related-post card (resolved, no finding)",
+      "quote": "Certified Chinese Translator: What “Certified” Actually Means, and What to Ask For",
+      "why": "Prior blocking finding resolved. Card href /blog/certified-chinese-translator (line 298), title (line 300) and date 'December 8, 2026' (line 301) match pages/resources/blog/certified-chinese-translator.html H1 (line 187), post-meta (line 188) and JSON-LD datePublished 2026-12-08 (line 55). The first card (lines 293-296) matches certified-vs-notarized-translation.html H1 and date June 17, 2026. No finding."
+    },
+    {
+      "line": 296,
+      "rule": "Compliance deadlines (scan question, ruled not a deadline)",
+      "quote": "Jason R. Ehlinger · June 17, 2026",
+      "why": "Publication date on a related-post card, not a compliance deadline. The urgency banner (line 80) uses {{ADA_DEADLINE_LARGE}}, {{ADA_DEADLINE_SMALL}} and {{SEC504_DEADLINE}} tokens. No typed deadline anywhere on the page. No finding."
+    },
+    {
+      "line": 280,
+      "rule": "ATA translator-level claim (no finding)",
+      "quote": "We use ATA Certified translators",
+      "why": "Approved translator-level wording. Trust-wall label 'ATA Certified Translators' (line 177) uses a generic globe icon, not an ATA emblem. No company-level ATA certification or membership claim. Line 237 (ATA certifies individuals by direction, both Spanish>English and English>Spanish) matches the publisher's 2026-12-21 verification. No finding."
+    },
+    {
+      "line": 280,
+      "rule": "Outcome promises (no finding)",
+      "quote": "Whether a petition is approved or a credential is accepted is decided by USCIS, the evaluator or the receiving institution, not by any translation vendor.",
+      "why": "Adjudicator-decides disclaimer present. Lines 197, 256 and 276 describe the translation, not an approval outcome. No finding."
+    },
+    {
+      "line": 200,
+      "rule": "Regulatory accuracy (no finding)",
+      "quote": "USCIS requires exactly that under 8 CFR 103.2(b)(3), and it does not require the translator to hold a license or be notarized.",
+      "why": "Matches 8 CFR 103.2(b)(3). Federal Court Interpreter Certification Examination described as Spanish/English only and as an interpreter credential (lines 232, 237); Spain's Ministry of Foreign Affairs, European Union and Cooperation appoints sworn translators and publishes a list (lines 222, 262). All match the publisher's 2026-12-21 verification. No ISO, ADA-certified, guaranteed-compliant or EO 13166 language. No finding."
+    },
+    {
+      "line": 280,
+      "rule": "Unverified marks with no claim register (advisory, non-blocking; owner item)",
+      "quote": "veteran-owned language services company, SAM registered and holding GSA Schedule and NASPO ValuePoint contracts",
+      "why": "Same 'Why Taika' wording passed on earlier blog reviews; in-repo trail: CLAUDE.md line 11 (veteran-owned), line 173 (GSA SIN 541930), NASPO ValuePoint contract page. The CLAUDE.md B2 claim register named in the reviewer brief does not exist in this repo's CLAUDE.md. Jason should restore B2. Not blocking."
+    },
+    {
+      "line": 280,
+      "rule": "Capability claims (no finding)",
+      "quote": "complete Spanish-to-English translations of civil, academic and legal records from any Spanish-speaking country",
+      "why": "Certified document translation is Taika's core service. The post does not claim Taika supplies Spanish sworn translators or federally certified court interpreters. No finding."
+    }
+  ]
+}

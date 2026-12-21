@@ -168,6 +168,10 @@
   from = "/blog/hindi-translators"
   to = "/pages/resources/blog/hindi-translators.html"
   status = 200
+[[redirects]]
+  from = "/blog/certified-spanish-translation"
+  to = "/pages/resources/blog/certified-spanish-translation.html"
+  status = 200
 
 [[redirects]]
   from = "/blog/school-district-language-access-plan"
@@ -1923,6 +1927,11 @@
 [[redirects]]
   from = "/pages/resources/blog/hindi-translators.html"
   to = "/blog/hindi-translators"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/pages/resources/blog/certified-spanish-translation.html"
+  to = "/blog/certified-spanish-translation"
   status = 301
   force = true
 [[redirects]]

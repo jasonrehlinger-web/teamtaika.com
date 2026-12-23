@@ -1,15 +1,33 @@
 {
   "file": "pages/resources/blog/translation-for-government.html",
-  "sha256": "635be943825c7d839d8e9a0bbf4f9975e95e41b3486ea270291cfe3e9af53fcd",
+  "sha256": "18c771c607d2e57211cb98fda92719560a351daea6a6fa3e2ad2e90a64772a79",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-11-15T07:06:38Z",
+  "at": "2026-12-23T07:04:11Z",
   "findings": [
+    {
+      "line": 223,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "Many agencies still use the numbers as an internal benchmark",
+      "why": "Unsourced generalisation about agency practice (also line 245, \"many agencies still organize it around the former four factors\"). Qualitative, no figure or named party. \"Agencies can still use\" would need no evidence."
+    },
+    {
+      "line": 243,
+      "rule": "Outcome promises (advisory, non-blocking)",
+      "quote": "which is what holds up in an OCR investigation",
+      "why": "Describes the evidentiary value of certified translation generally, not a promised result for a client. \"Which is the evidence you can show in an OCR investigation\" would be safer."
+    },
+    {
+      "line": 55,
+      "rule": "Structured-data accuracy (advisory, non-blocking)",
+      "quote": "\"dateModified\": \"2026-06-05\"",
+      "why": "The page has been substantively revised since this date."
+    },
     {
       "line": 336,
       "rule": "ATA membership (open question, flagged not failed)",
       "quote": "ATA Member",
-      "why": "Company-level ATA corporate membership is unresolved as of 2026-11-11. CLAUDE.md B2 is cited as forbidding it, and nobody has confirmed whether Taika holds corporate membership. Per the reviewer spec it stays on existing pages and is not deleted until Jason answers; do not copy it onto new pages. This is pre-existing footer text. Advisory only: it does not block this page."
+      "why": "Company-level ATA membership is unresolved pending Jason. Pre-existing footer text: leave in place, do not copy to new pages."
     }
   ]
 }

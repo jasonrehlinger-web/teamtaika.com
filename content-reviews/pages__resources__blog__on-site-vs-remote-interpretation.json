@@ -1,39 +1,57 @@
 {
   "file": "pages/resources/blog/on-site-vs-remote-interpretation.html",
-  "sha256": "79467541add3e8e1b43f843bffedad43967148e1903bed568f0fafd0fb7f4979",
+  "sha256": "4f3e6ef6509cbac5c86028da6ab78b21886619cb682876669850e2717d9c4ce4",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-20T07:03:42Z",
+  "at": "2026-12-24T07:06:21Z",
   "findings": [
     {
-      "line": 198,
-      "rule": "Capability claims (checked, no issue)",
-      "quote": "keep phone and <a href=\"https://www.taikatranslations.com/interpretation/video-remote-interpretation\">video remote interpretation</a> for the rest",
-      "why": "Today's only change. Adds a link to the TT VRI service page; it asserts no new service, since the page already states Taika provides on-demand video interpretation (lines 237, 287, 293). Informational only."
+      "line": 237,
+      "rule": "Contract scope (previous blocking finding, resolved)",
+      "quote": "Need all three modalities from one provider?",
+      "why": "NASPO and GSA are no longer tied to interpreting here or on lines 287 and 293. NASPO Master Agreement 40-00000-24-00076AJ covers Document Translation only, and the published GSA price list (47QRAA18D00GT, Mod PS-0014, 2023-05-19) has no interpreting items. Do not re-add either vehicle to an interpreting offer without contract evidence. Interpretation itself is a listed Taika service in CLAUDE.md."
     },
     {
-      "line": 378,
-      "rule": "ATA membership (open question, flagged not failed)",
-      "quote": "ATA Member",
-      "why": "Pre-existing footer text. Nobody has confirmed whether Taika holds ATA corporate membership (open since 2026-11-11). Per the reviewer spec it is not deleted from existing pages until Jason answers, and it must not be copied onto new pages. Advisory only: it does not block this page."
+      "line": 234,
+      "rule": "Unverified facts (previous blocking finding, resolved)",
+      "quote": "have reached mixed results",
+      "why": "Consistent with PMID 20107916, 30021688 and 32957819."
+    },
+    {
+      "line": 211,
+      "rule": "Regulatory accuracy (previous blocking finding, resolved)",
+      "quote": "for a person who uses sign language the interpreter has to be on-site or on video",
+      "why": "Lines 210, 211 and 257 checked against 28 CFR 35.160 and 36.303; line 209 against 45 CFR 92.201(f)."
+    },
+    {
+      "line": 272,
+      "rule": "Clarity (advisory, non-blocking)",
+      "quote": "switch to phone, then schedule an on-site interpreter",
+      "why": "Works for spoken languages only. For sign language the fallback cannot be phone, as line 211 says. Suggest adding that exception."
+    },
+    {
+      "line": 176,
+      "rule": "Contract labels (ruled on, non-blocking)",
+      "quote": "NASPO ValuePoint",
+      "why": "The GSA and NASPO labels in the trust wall (lines 175-176) and footer (lines 329, 330, 378) state only that Taika holds the contracts, which is true. They do not claim interpreting is orderable on them."
     },
     {
       "line": 178,
       "rule": "ATA company-level claim (advisory, non-blocking)",
       "quote": "ATA Certified Vendors",
-      "why": "Pre-existing trust-wall label, deliberately renamed from 'ATA Member' in commit 78cf6e2 to mean the linguists Taika engages. It sits in a row of company credentials (GSA, NASPO, VOSB, SAM), so a buyer could read it as 'Taika is an ATA-certified vendor', and ATA does not certify companies. Not failed because it predates this edit. Jason should consider 'ATA Certified Translators' sitewide."
+      "why": "Pre-existing trust-wall label that can be read as a company certification. For Jason, sitewide."
+    },
+    {
+      "line": 378,
+      "rule": "ATA membership (open question, non-blocking)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text, unconfirmed since 2026-11-11. Neither delete it nor add it elsewhere until Jason answers."
     },
     {
       "line": 378,
       "rule": "Unverified facts (advisory, non-blocking)",
       "quote": "BBB Accredited A+",
-      "why": "Pre-existing footer text with no verification record in this repo. Jason should confirm the accreditation is current."
-    },
-    {
-      "line": 303,
-      "rule": "Compliance deadlines (scan question, cleared)",
-      "quote": "June 10, 2026",
-      "why": "Publication date on the related-post card for the OPI vs. VRI guide, not a compliance deadline. The only deadlines on the page (line 80) are {{TOKEN}}s, as required."
+      "why": "Pre-existing footer text with no verification record found in this repo. Jason should confirm it is current."
     }
   ]
 }

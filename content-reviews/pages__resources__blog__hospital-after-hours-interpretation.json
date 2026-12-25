@@ -1,0 +1,87 @@
+{
+  "file": "pages/resources/blog/hospital-after-hours-interpretation.html",
+  "sha256": "39ce8d4f486184f29df8afdc2190859e3f256a9901090d01f19bec01f7db1708",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-25T07:04:53Z",
+  "findings": [
+    {
+      "line": 201,
+      "rule": "Regulatory accuracy (previous blocking finding, resolved)",
+      "quote": "Staff who are not qualified interpreters or qualified bilingual staff may not substitute.",
+      "why": "Staff rule now stands apart from the emergency exception, matching 45 CFR 92.201(e)(4). Checked against eCFR text as of 2026-12-01."
+    },
+    {
+      "line": 212,
+      "rule": "Regulatory accuracy (previous blocking finding, resolved)",
+      "quote": "The same emergency conditions apply to minor children under §92.201(e)(3), and an emergency is the only exception for them.",
+      "why": "Matches (e)(3). The added sentence that (e)(4) has no emergency exception also matches the text."
+    },
+    {
+      "line": 221,
+      "rule": "Regulatory accuracy (previous blocking finding, resolved)",
+      "quote": "in private, with a qualified interpreter present and the companion out of the room",
+      "why": "All conditions of (e)(2)(ii) are now stated, including documentation of the request and agreement."
+    },
+    {
+      "line": 198,
+      "rule": "Capability claim (previous blocking finding, resolved)",
+      "quote": "on-demand phone interpreting, video and on-site interpreters",
+      "why": "On-demand is now limited to phone, consistent with pages/services/interpretation.html. Do not restore on-demand video as a Taika offer until Jason confirms it."
+    },
+    {
+      "line": 259,
+      "rule": "Regulatory accuracy (previous advisory, resolved)",
+      "quote": "dedicated high-speed, wide-bandwidth video connection or wireless connection",
+      "why": "Matches 92.201(f)(1)."
+    },
+    {
+      "line": 201,
+      "rule": "Completeness (advisory, non-blocking)",
+      "quote": "Accompanying family members and minor children may not either, except as a",
+      "why": "The quick answer omits the adult patient-request path in (e)(2)(ii). It errs on the strict side and line 221 explains the path in full. Optional: add a short pointer."
+    },
+    {
+      "line": 247,
+      "rule": "Clarity (advisory, non-blocking)",
+      "quote": "OPI or VRI on demand",
+      "why": "Describes the modality generally, not a Taika offer, so it passes. Taika's own service page lists VRI as scheduled, so a reader could infer otherwise."
+    },
+    {
+      "line": 56,
+      "rule": "Metadata (advisory, non-blocking)",
+      "quote": "\"dateModified\": \"2026-10-09\"",
+      "why": "Stale once this edit ships."
+    },
+    {
+      "line": 80,
+      "rule": "Compliance deadlines (advisory, sitewide)",
+      "quote": "Healthcare Section 504 deadline: {{SEC504_DEADLINE}}",
+      "why": "Correctly tokenised, but shows only the May 2027 date although the data file also carries a May 2028 date for smaller entities."
+    },
+    {
+      "line": 176,
+      "rule": "Contract labels (ruled on, non-blocking)",
+      "quote": "NASPO ValuePoint",
+      "why": "GSA and NASPO labels (175-176, 320-321, 369) state contract holding only. Neither vehicle is tied to interpreting on this page; do not re-add them to lines 279 or 285."
+    },
+    {
+      "line": 178,
+      "rule": "ATA (ruled on, approved)",
+      "quote": "ATA Certified Translators",
+      "why": "Refers to individual translators, as do lines 279 and 285. The generic globe icon is not an ATA emblem."
+    },
+    {
+      "line": 369,
+      "rule": "ATA membership (open question, non-blocking)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text, unconfirmed since 2026-11-11. Neither delete it nor add it elsewhere until Jason answers."
+    },
+    {
+      "line": 369,
+      "rule": "Unverified facts (advisory, sitewide)",
+      "quote": "BBB Accredited A+",
+      "why": "Pre-existing shared text with no verification record found in this repo. The same applies to \"5.0 Google Rating\" (162) and \"300+ languages\" (309). For Jason to confirm."
+    }
+  ]
+}

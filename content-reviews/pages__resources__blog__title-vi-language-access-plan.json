@@ -1,15 +1,27 @@
 {
   "file": "pages/resources/blog/title-vi-language-access-plan.html",
-  "sha256": "a4fc2eece4060fa242f66b5733fb2120bc07faef6011d090cb84a06f0e7851f1",
+  "sha256": "08dd9d6a9e9244ce30f7a7741e1bc05b9cdd2ba713678c67919f9ea6a06c541d",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-11-21T07:07:22Z",
+  "at": "2026-12-28T08:52:38Z",
   "findings": [
+    {
+      "line": 44,
+      "rule": "Attribution could be fuller (advisory, non-blocking)",
+      "quote": "DOJ no longer reads the statute that broadly",
+      "why": "Accurate as to the July 14, 2025 memorandum. But the narrower reading is not only DOJ's: in Alexander v. Sandoval, 532 U.S. 275 (2001), the Supreme Court itself said it had rejected Lau's interpretation of section 601 as reaching beyond intentional discrimination. The page cites the case; saying the Court said so would be clearer."
+    },
+    {
+      "line": 45,
+      "rule": "Incomplete legal status (advisory, non-blocking)",
+      "quote": "In December 2025 DOJ also removed the disparate-impact provisions from its Title VI regulations",
+      "why": "Correct. DOT, Labor, State, HHS and Education made matching changes in June-July 2026."
+    },
     {
       "line": 91,
       "rule": "Capability claims (advisory, non-blocking)",
       "quote": "We deliver certified translation with a signed certification statement on every file",
-      "why": "Not listed in the CLAUDE.md register, but a signed certification of accuracy is what defines a certified translation, and certified translation is Taika's core service. Not ruled a failure. Noted so Jason can confirm it holds for every delivery, including government vital-document jobs."
+      "why": "Consistent with other site pages, but not in the CLAUDE.md register. Jason to confirm it holds for every delivery."
     }
   ]
 }

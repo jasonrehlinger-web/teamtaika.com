@@ -1,0 +1,51 @@
+{
+  "file": "pages/resources/blog/school-district-language-access-plan.html",
+  "sha256": "33ff79b7bee3d00c2b4550ef26e99256e22198dfb1313675c385e603402e4779",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-29T07:05:36Z",
+  "findings": [
+    {
+      "line": 198,
+      "rule": "Legal accuracy (previous blocking finding, resolved)",
+      "quote": "although the Department of Education has since narrowed its own Title VI regulations",
+      "why": "Lines 198 and 209 now report the repeal. Verified against the final rule, 91 Fed. Reg. 46733, effective July 24, 2026, which removed the disparate-impact provisions of 34 CFR part 100."
+    },
+    {
+      "line": 210,
+      "rule": "Legal accuracy (previous advisory, resolved)",
+      "quote": "Its text is about students",
+      "why": "Matches 20 U.S.C. 1703(f). The sentence about parent communication is a cautious reading of the text, not a quotation from it. Line 201 now says each law has its own scope."
+    },
+    {
+      "line": 212,
+      "rule": "Legal accuracy (previous advisory, resolved)",
+      "quote": "for districts using Title I or Title III funds",
+      "why": "Matches 20 U.S.C. 6312(e)(3)(A) and the format and language rule in 6312(e)(4)."
+    },
+    {
+      "line": 264,
+      "rule": "Contract scope (previous advisory, resolved)",
+      "quote": "where their state has signed a participating addendum with Taika",
+      "why": "Limited to document translation. Interpreting is not tied to NASPO or GSA."
+    },
+    {
+      "line": 178,
+      "rule": "ATA company-level claim (advisory, non-blocking)",
+      "quote": "ATA Certified Vendors",
+      "why": "Existing sitewide trust-wall label that can be read as a company certification. For Jason, sitewide."
+    },
+    {
+      "line": 349,
+      "rule": "ATA membership (open question, non-blocking)",
+      "quote": "ATA Member",
+      "why": "Existing footer text, unresolved since 2026-11-11. Do not delete it or add it elsewhere until Jason answers."
+    },
+    {
+      "line": 349,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "BBB Accredited A+",
+      "why": "Existing footer text with no verification record found in this repo. Jason should confirm it is current."
+    }
+  ]
+}

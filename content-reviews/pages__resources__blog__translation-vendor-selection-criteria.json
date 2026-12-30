@@ -1,0 +1,45 @@
+{
+  "file": "pages/resources/blog/translation-vendor-selection-criteria.html",
+  "sha256": "0b7e658031520158204526affb6638349ec21c955f1a4e683bd518b4ed706edf",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2026-12-30T07:05:49Z",
+  "findings": [
+    {
+      "line": 178,
+      "rule": "ATA certification (previous blocking finding, resolved)",
+      "quote": "ATA Certified Translators",
+      "why": "Was 'ATA Certified Vendors'. Now the approved translator-level wording; the globe icon is generic, not an ATA emblem."
+    },
+    {
+      "line": 290,
+      "rule": "GSA Schedule eligibility (previous blocking finding, resolved)",
+      "quote": "Federal buyers can order document translation through our GSA Schedule; state and local buyers can use NASPO ValuePoint where their state has signed a participating addendum with us.",
+      "why": "Now consistent with GSA's eligible-SIN list for Cooperative Purchasing, which does not include 541930 (gsa.gov, checked 2026-12-30), and with this site's GSA buying guide. The NASPO route is conditional and limited to document translation."
+    },
+    {
+      "line": 290,
+      "rule": "ISO wording (no finding)",
+      "quote": "our process meets and exceeds ISO 17100 standards, but that is our own statement about how we work, not a third-party certificate",
+      "why": "Approved wording, with an explicit denial of certification. ISO 18587 appears only where machine translation is discussed."
+    },
+    {
+      "line": 381,
+      "rule": "Advisory: ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text. Whether Taika holds ATA corporate membership is unresolved since 2026-11-11. Not to be deleted or copied to new pages until Jason answers."
+    },
+    {
+      "line": 162,
+      "rule": "Advisory: marks with no claim register",
+      "quote": "5.0 Google Rating; SBA VOSB; GSA Schedule; NASPO ValuePoint; SAM Registered; BBB Accredited A+",
+      "why": "Pre-existing marks at lines 162, 175-179, 290 and 381. The reviewer brief points to CLAUDE.md B2 for verified marks, but this repo's CLAUDE.md has no B2 section. Accepted in earlier reviews. Jason should restore the register."
+    },
+    {
+      "line": 296,
+      "rule": "Advisory: service commitment",
+      "quote": "We will respond with a written answer to every question on the checklist above, plus a quote.",
+      "why": "Also at lines 223 and 290. This commits staff to naming or profiling the linguist, stating subcontractor use and explaining the quote, in writing, for each enquiry. Not a credential or outcome claim, so it does not block. Jason should confirm intake staff do this."
+    }
+  ]
+}

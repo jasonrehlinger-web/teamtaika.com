@@ -1,21 +1,45 @@
 {
   "file": "pages/resources/blog/nonprofit-language-access-federal-funding.html",
-  "sha256": "4083eac79deb9244a2ad08a5504db76093130230b8f550fc4e84b876e638fe70",
+  "sha256": "a754eb947468db708f759da9df5aa8dce2cb07a6eac82c1755e35261dec49063",
   "verdict": "pass",
   "reviewer": "content-reviewer",
-  "at": "2026-12-13T07:03:39Z",
+  "at": "2027-01-01T07:05:40Z",
   "findings": [
     {
-      "line": 368,
-      "rule": "ATA membership (open question, flagged not failed)",
-      "quote": "ATA Member",
-      "why": "Pre-existing footer text. Whether Taika holds ATA corporate membership has been unresolved since 2026-11-11. Per the reviewer spec it stays on existing pages until Jason answers and must not be copied onto new pages. Advisory only."
+      "line": 233,
+      "rule": "Regulatory accuracy (advisory, non-blocking)",
+      "quote": "No federal guidance has demanded that every nonprofit translate everything into every language.",
+      "why": "A universal negative that was not checked against every agency's guidance. It is consistent with the HHS 2003 guidance (68 FR 47311), which uses a four-factor balance and disclaims undue burdens on small nonprofits. Safer wording: 'HHS's 2003 guidance does not demand that every nonprofit translate everything into every language.'"
     },
     {
-      "line": 368,
+      "line": 277,
+      "rule": "Regulatory accuracy (advisory, non-blocking)",
+      "quote": "require meaningful access for LEP individuals",
+      "why": "45 CFR 92.201(a) was confirmed in force in the current eCFR, but its wording is 'reasonable steps to provide meaningful access'. The page's shorthand is slightly stronger than the text. Safer wording: 'require reasonable steps to provide meaningful access for LEP individuals'."
+    },
+    {
+      "line": 283,
+      "rule": "Unverified facts (advisory, non-blocking)",
+      "quote": "many funders now ask about reach in the application itself",
+      "why": "Pre-existing soft generalisation with no source. No figure or named funder is given, so it is not failed. Softening to 'some funders ask' would remove the question."
+    },
+    {
+      "line": 377,
+      "rule": "ATA membership (open question, flagged not failed)",
+      "quote": "ATA Member",
+      "why": "Pre-existing footer text. Company-level ATA membership has been unresolved since 2026-11-11. Per the reviewer spec it stays on existing pages until Jason answers. Advisory only."
+    },
+    {
+      "line": 377,
       "rule": "Unverified facts (advisory, non-blocking)",
       "quote": "BBB Accredited A+",
-      "why": "Pre-existing footer text with no verification record in this repo; the same footer passed review on other blog pages. Jason should confirm the accreditation is current."
+      "why": "Pre-existing footer text with no verification record in this repo's CLAUDE.md. Jason should confirm it is current. The same applies to '5.0 Google Rating' in the nav (line 162)."
+    },
+    {
+      "line": 176,
+      "rule": "Contract scope (advisory, non-blocking)",
+      "quote": "NASPO ValuePoint",
+      "why": "The GSA and NASPO labels in the trust wall (lines 175-176) and footer (lines 328, 329, 377) are pre-existing and state contract holding only. The body and both CTAs no longer mention either vehicle, so interpreting is not tied to NASPO or GSA. Do not re-add them to lines 287 or 292. CLAUDE.md B2, the register the brief names, is not in this repo's CLAUDE.md."
     }
   ]
 }

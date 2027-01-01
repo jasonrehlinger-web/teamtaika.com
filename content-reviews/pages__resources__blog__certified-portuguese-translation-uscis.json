@@ -1,0 +1,45 @@
+{
+  "file": "pages/resources/blog/certified-portuguese-translation-uscis.html",
+  "sha256": "e17f1a5252f723f197c09b5bbf25701449c00e11fa34ad51116266fa600ff9fa",
+  "verdict": "pass",
+  "reviewer": "content-reviewer",
+  "at": "2027-01-01T01:44:05Z",
+  "findings": [
+    {
+      "line": 236,
+      "rule": "Regulatory accuracy (prior blocking finding, resolved)",
+      "quote": "For certificates issued on or after November 21, 2017, it says the full-text version is needed to establish the parent-child relationship",
+      "why": "The omitted exception is now stated, with its reason. Matches search-index extracts of the travel.state.gov Brazil page and a citizenx.com page with much the same text; the live State page was not read. The 2017 date is a document-issue date, not a compliance deadline. No finding."
+    },
+    {
+      "line": 238,
+      "rule": "Source scope (prior advisory, resolved)",
+      "quote": "its instructions for people 18 and over claiming U.S. citizenship ask for the inteiro teor with the parents' information",
+      "why": "Now matches the scope of the embassy page, seen as a search-index extract only. No finding."
+    },
+    {
+      "line": 274,
+      "rule": "Unsupported prediction (prior advisory, resolved)",
+      "quote": "you risk a request for evidence, and the delay that comes with it",
+      "why": "Now framed as a risk; og:description (line 10) now says 'can lead to'. No finding."
+    },
+    {
+      "line": 278,
+      "rule": "Advisory, non-blocking - marks with no claim register (owner item)",
+      "quote": "veteran-owned, SAM-registered language services company",
+      "why": "Veteran-owned is in CLAUDE.md; SAM registration is not, but the same wording passed on earlier posts. The CLAUDE.md B2 register named in the reviewer brief does not exist in this repo. Jason should restore it."
+    },
+    {
+      "line": 278,
+      "rule": "ATA and outcome promises (no finding)",
+      "quote": "We use ATA Certified translators",
+      "why": "Approved translator-level wording; no company-level ATA claim or emblem. Same paragraph says USCIS alone decides."
+    },
+    {
+      "line": 294,
+      "rule": "Compliance deadlines (scan question, ruled not a deadline)",
+      "quote": "June 17, 2026",
+      "why": "Publication date of a related post. The banner (line 80) uses tokens. No finding."
+    }
+  ]
+}
